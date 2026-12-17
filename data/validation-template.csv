@@ -1,0 +1,5 @@
+
+test_id,test_case,input,expected_result,observed_result,status
+T01,Normal Input,Valid application record,Application should be accepted,Application data is valid,Passed
+T02,Missing Input,Empty application_id,Missing field should be identified,Missing or empty fields,Passed
+T03,Constraint Violation,Invalid status rejected,Invalid status should be identified,Invalid application status,Passed

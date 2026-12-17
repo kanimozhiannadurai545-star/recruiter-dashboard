@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruiter Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Recruiter Dashboard</h1>
+    <p>Application Management System</p>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Applications</h3>
+            <h2 id="totalCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <h2 id="pendingCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Open</h3>
+            <h2 id="openCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Closed</h3>
+            <h2 id="closedCount">0</h2>
+        </div>
+    </div>
+
+    <h2>Application Records</h2>
+
+    <label for="statusFilter">Filter by Status:</label>
+
+    <select id="statusFilter">
+        <option value="all">All</option>
+        <option value="pending">Pending</option>
+        <option value="open">Open</option>
+        <option value="closed">Closed</option>
+    </select>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Application ID</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Submitted Date</th>
+                <th>Reviewer Role</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="applicationTable">
+        </tbody>
+    </table>
+
+<!-- Recruiter Review Section -->
+<div id="reviewSection" style="display: none;">
+    <h2>Recruiter Review</h2>
+
+    <p><strong>Application ID:</strong> <span id="reviewId"></span></p>
+    <p><strong>Role:</strong> <span id="reviewRole"></span></p>
+    <p><strong>Status:</strong> <span id="reviewStatus"></span></p>
+    <p><strong>Submitted Date:</strong> <span id="reviewDate"></span></p>
+    <p><strong>Reviewer Role:</strong> <span id="reviewerRole"></span></p>
+
+    <button id="closeReview">Close Review</button>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #243b55;
+}
+
+.dashboard {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 25%;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px lightgray;
+}
+
+.card h3 {
+    color: gray;
+}
+
+.card h2 {
+    color: #243b55;
+    font-size: 28px;
+}
+
+select {
+    padding: 8px;
+    margin: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #243b55;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
